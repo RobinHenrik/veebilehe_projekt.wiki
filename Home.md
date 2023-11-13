@@ -1,1 +1,1 @@
-Welcome to the veebilehe_projekt wiki!
+Meie veebilehe projektiks on tudengi retseptiraamat.
